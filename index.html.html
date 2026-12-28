@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>曼谷跨年小旅行</title>
+<meta name="claude:search" content="曼谷四天三夜跨年旅行手册。首页有出发倒计时，各天分页显示时间、行程、交通和美食清单。泰奶橙、芒果黄、斑斓绿配色的可爱简约风。">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,900;1,600&family=Noto+Serif+SC:wght@500;900&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);--bg:#fdf5e8;--card:#fffdf8;--ink:#3b2418;--mute:#8b7263;--o:#e8651f;--y:#ffd65a;--g:#1f7a63;--p:#f27a9b;--t:#fdf5e8}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#1d1512;--card:#2b201b;--ink:#fbeee0;--mute:#bfa999;--o:#ff934f;--y:#e9bd3f;--g:#55b89c;--p:#f590ac;--t:#1d1512}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#1d1512;--card:#2b201b;--ink:#fbeee0;--mute:#bfa999;--o:#ff934f;--y:#e9bd3f;--g:#55b89c;--p:#f590ac;--t:#1d1512}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 "Noto Serif SC",serif}
+main{max-width:680px;margin:auto;padding:14px}
+h1,h2,.en{font-family:"Playfair Display","Noto Serif SC",serif;line-height:1.1}
+nav{display:flex;justify-content:space-between;border-block:3px double var(--ink);padding:7px 0;gap:6px;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;font-weight:900;font-size:13px;padding:2px 7px}
+nav a.on{background:var(--ink);color:var(--bg)}
+.kick{letter-spacing:.25em;font-size:11px;font-weight:900;text-transform:uppercase}
+.cover{background:var(--o);color:var(--t);margin-top:14px;padding:18px;border-radius:180px 180px 8px 8px;text-align:center;overflow:hidden}
+.mast{font-size:clamp(46px,14vw,92px);margin:4px 0;letter-spacing:-.03em}
+.cover svg{width:100%;display:block;margin-top:8px}
+.who{display:inline-block;background:var(--y);color:#3b2418;padding:4px 18px;border-radius:99px;font-weight:900;transform:rotate(-2deg)}
+.lines{display:grid;grid-template-columns:1fr 1fr;text-align:left;gap:12px;border-top:1px solid;padding-top:12px;font-size:13px}
+.lines b{display:block;font-size:19px}
+#cd{display:grid;grid-template-columns:repeat(4,1fr);border-block:3px solid var(--ink);margin-top:18px;text-align:center}
+#cd div{padding:10px 0;font-size:12px}#cd div+div{border-left:1px solid var(--ink)}
+#cd b{display:block;font:900 36px "Playfair Display",serif;color:var(--o)}
+.pass{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;text-align:center;background:var(--card);border:2px dashed var(--o);border-radius:14px;padding:12px;margin:12px 0}
+.pass b{display:block;font:900 30px "Playfair Display",serif}
+.toc{display:flex;gap:14px;align-items:center;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--mute);padding:12px 0}
+.toc i{font:900 44px "Playfair Display",serif;color:var(--p);min-width:64px}
+.toc span{margin-left:auto;font-size:30px}
+.open{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:end;margin-top:20px;border-bottom:6px solid var(--ink);padding-bottom:10px}
+.num{font:900 112px/.85 "Playfair Display",serif;color:var(--o)}
+.open h1{margin:0;font-size:30px}
+.lede::first-letter{float:left;font-size:46px;line-height:1;padding:4px 8px 0 0;color:var(--g);font-weight:900}
+.row{display:grid;grid-template-columns:66px 1fr;gap:16px}
+.row time{font:900 20px "Playfair Display",serif;color:var(--o);text-align:right;padding-top:10px}
+.row>div{border-left:2px solid var(--g);padding:10px 0 14px 18px;position:relative}
+.row>div:before{content:"✿";position:absolute;left:-9px;top:10px;color:var(--p);background:var(--bg);line-height:1.4}
+.row b{font-size:16px}.row small{display:block;color:var(--mute)}
+h2{font-size:25px;text-align:center;border-block:1px solid var(--ink);padding:12px 0;margin:30px 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.food{background:var(--card);border-radius:90px 90px 12px 12px;overflow:hidden;text-align:center;box-shadow:0 4px 14px #0002}
+.food span{display:block;font-size:52px;padding:18px;background:var(--y)}
+.food:nth-child(3n+2) span{background:var(--p)}.food:nth-child(3n) span{background:var(--g)}
+.food div{padding:12px}.food b{display:block}.food small{color:var(--mute)}
+.food:first-child{grid-column:1/-1}
+.note{background:var(--g);color:var(--t);padding:18px;border-radius:12px;margin-top:24px}
+.note h2{margin-top:0;border-color:currentColor}
+.end{text-align:center;margin:28px 0;color:var(--mute)}
+</style>
+</head>
+<body>
+<main>
+<nav></nav>
+<div id="view"></div>
+</main>
+<script>
+const R=a=>'<div style="margin-top:14px">'+a.map(([t,n,w])=>`<div class="row"><time>${t}</time><div><b>${n}</b>${w?`<small>${w}</small>`:''}</div></div>`).join('')+'</div>';
+const F=(h,a)=>`<h2>${h}</h2><div class="grid">`+a.map(([i,n,d])=>`<div class="food"><span>${i}</span><div><b>${n}</b><small>${d}</small></div></div>`).join('')+'</div>';
+const ledes=['带上护照和好胃口，小林和小姚的曼谷故事从一盘打抛饭开始，用炸鸡和海鲜迎接新年。','新年第一天，先向四面佛问好，再从商场一路吃到朱拉隆功的夜色里。','上午在市集寻宝，傍晚搭船看昭披耶河，晚上走进唐人街的霓虹。','行李装满纪念品，清晨出发，把好心情带回家。'];
+const head=(c,d,t)=>{const n=+d.split('Day ')[1];return `<div class="open"><div class="num">0${n}</div><div><div class="kick">${d}</div><h1>${t}</h1></div></div><p class="lede">${ledes[n-1]}</p>`};
+const days={
+d1:head('','12/31（四）· Day 1','✈️ 飞去曼谷跨年')+R([
+['09:00','前往机场 KLIA T2'],
+['11:50','KLIA T2 起飞','✈️ 航班'],
+['13:05','抵达 DMK T1','入境、取行李（泰国时间）'],
+['14:00','DMK → The Bazaar Hotel','🚕 Grab Car，约 35–60 分钟 · 至 15:00'],
+['15:00','Hotel Check-in','放行李、准备出发'],
+['15:30','Phed Mark 打抛猪肉饭 🍳','🚕 Grab Car，约 30–45 分钟'],
+['16:30','步行去 Mae Varee','🚶 约 10–15 分钟'],
+['16:45','Mae Varee 买芒果糯米饭 🥭'],
+['17:00','EmSphere 逛商场 + Brassica Doughnuts 🍩','🚆 BTS Thong Lo → Phrom Phong，约 10–15 分钟（含步行）'],
+['20:15','EmSphere → 酒店附近 7-Eleven','🚕 Grab Car，约 25–45 分钟'],
+['20:45','7-Eleven + 回酒店','饮料、零食、宵夜补充品'],
+['21:30','酒店跨年 🎆','等外卖、休息、跨年']])+F('🎉 跨年外卖',[
+['🍗','Choongman Chicken','必点 Snow Onion Chicken'],
+['🦀','Puponfai & Zapponfai','螃蟹、皮皮虾、龙虾'],
+['🏪','7-11 食物','饮料、零食、宵夜']]),
+
+d2:head('p','1/1（五）· Day 2','🪷 参拜、逛街、吃夜市')+R([
+['10:30','从 The Bazaar Hotel 出发','MRT + BTS / Grab Car'],
+['11:30','Factory Coffee ☕','喝咖啡、吃招牌甜点'],
+['12:00','前往四面佛一带','🚆 BTS'],
+['12:15','四面佛 Erawan Shrine 🙏','参拜、拍照 · 步行'],
+['13:00','CentralWorld 购物 + 美食打卡 🛍️','🚶 步行约 5–10 分钟'],
+['18:00','前往 MBK 天桥','🚶 步行约 15–20 分钟'],
+['18:30','MBK Skywalk 📸','拍 Bangkok 招牌和 BTS 列车'],
+['19:00','Banthat Thong / Chula 美食街','晚餐 + 甜品 · Grab Motor / Grab Car'],
+['22:15','返回酒店','Grab Car 或 MRT']])+F('🧋 CentralWorld 美食清单',[
+['🧋','Karun Thai Tea（3F）','金箔泰奶，甜度较高，可以两人分享'],
+['🍡','Kanom Siam（7F）','斑斓风味泰式糯米甜点'],
+['🥞','Little Bee（7F）','泰式脆煎饼'],
+['🥤','KHIRI Thai Tea（7F）','泰奶冰沙'],
+['🍧','After You（7F）','刨冰和冰面包']])+F('🌙 朱拉隆功夜市美食清单',[
+['🐮',"Mother's Cow ⭐必吃",'鲜奶、烤栗子奶、抹茶冰沙、酸奶雪糕、牛奶吐司'],
+['🍞','Pungdet','斑斓和泰奶口味熔岩烤面包'],
+['🦐','Som Som Seafood','海鲜晚餐，视排队情况决定'],
+['🥛','Milk Boy','鲜奶和甜品，有胃口再加站']]),
+
+d3:head('g','1/2（六）· Day 3','⛴️ 市集、河景、唐人街')+R([
+['10:30','从 The Bazaar Hotel 出发','MRT / Grab'],
+['10:45','Chatuchak Weekend Market 🐘','买衣服和纪念品 · 步行'],
+['13:00','Chatuchak → ICONSIAM','🚆 BTS + Gold Line'],
+['13:30','ICONSIAM','SookSiam、购物、午餐'],
+['17:00','ICONSIAM River Park','河边走走、拍照 · 至 17:45'],
+['17:45','ICONSIAM Pier 搭船去 Chinatown','⛴️ 昭披耶河观光船'],
+['18:15','抵达 Ratchawong Pier（N5）','下船步行'],
+['18:30','Chinatown / Yaowarat 🏮','夜市、美食、拍照'],
+['20:30','返回酒店','MRT / Grab Car · 约 21:15 到']])+`<div class="note"><h2>💡 搭船小贴士</h2><p>🎫 <b>买票：</b>从 ICONSIAM 大门 Gate 2（水上市场同一层）走出去，右手边就是售票处。</p><p>📍 <b>下船：</b>Ratchawong（N5），上船后中间停一站，<b>再下一站</b>就下，大约 5 分钟。</p><p>🙋 怕坐过站可以拿票根问工作人员，她会提醒。上下船都会查票，票根收好。</p><p>🚶 下船后走约 10 分钟到唐人街。</p><small>⚠️ 新年期间班次可能调整，当天先看末班时间。</small></div>`,
+
+d4:head('','1/3（日）· Day 4','🏠 回家啦')+R([
+['06:00','起床、梳洗、整理行李'],
+['06:30','Check-out + 叫车','确认护照、机票和行李 🛂'],
+['06:45','从 The Bazaar Hotel 出发','🚕 Grab Car'],
+['07:45','抵达 DMK T1','Check-in、早餐、过安检'],
+['09:55','DMK T1 起飞 ✈️','泰国时间'],
+['13:15','抵达 KLIA T2 🏠','马来西亚时间']])};
+days.home=`<div class="cover"><div class="kick">Vol.01 · New Year Special · สวัสดี</div><h1 class="mast">BANGKOK</h1><div class="who">小林 ♡ 小姚 的跨年旅行</div><svg viewBox="0 0 320 130" aria-hidden="true"><circle cx="160" cy="70" r="55" fill="#ffd65a"/><path fill="#3b2418" d="M160 8l5 30 8 8-2 14 10 10-2 16 14 12v32h-66V98l14-12-2-16 10-10-2-14 8-8zM70 62l14 34 8 8v26H48v-26l8-8zM250 62l14 34 8 8v26h-44v-26l8-8z"/><text x="6" y="126" font-size="34">🐘</text><text x="272" y="126" font-size="34">🛺</text></svg><div class="lines"><div><b>吃遍曼谷</b>打抛饭、泰奶、芒果糯米饭</div><div><b>四天三夜</b>2026/12/31 – 2027/1/3</div></div></div><div id="cd"></div><p id="msg" style="text-align:center">距离 12/31 11:50 起飞（马来西亚时间）</p><div class="pass"><div><b>KUL</b>T2 · 11:50</div><div>✈️<br><small>12/31</small></div><div><b>DMK</b>T1 · 13:05</div></div><div class="pass"><div><b>DMK</b>T1 · 09:55</div><div>✈️<br><small>1/3</small></div><div><b>KUL</b>T2 · 13:15</div></div><p style="text-align:center">🧳 小林 &nbsp;·&nbsp; 🧳 小姚<br>🏨 The Bazaar Hotel</p><h2>本期目录</h2><a class="toc" href="#d1"><i>01</i><div><b>飞去跨年</b><br><small>12/31 · 打抛饭、EmSphere</small></div><span>🎆</span></a><a class="toc" href="#d2"><i>02</i><div><b>拜拜与好味</b><br><small>1/1 · 四面佛、CentralWorld、Chula</small></div><span>🪷</span></a><a class="toc" href="#d3"><i>03</i><div><b>河上日记</b><br><small>1/2 · Chatuchak、ICONSIAM、唐人街</small></div><span>⛴️</span></a><a class="toc" href="#d4"><i>04</i><div><b>带着回忆回家</b><br><small>1/3 · DMK → KLIA T2</small></div><span>🧳</span></a><div class="note">🎒 出发前：护照、机票、TDAC 入境卡、泰铢、上网卡、充电宝</div>`;
+const names={home:'🏠 首页',d1:'Day 1',d2:'Day 2',d3:'Day 3',d4:'Day 4'};
+const go=Date.parse('2026-12-31T11:50:00+08:00');
+function tick(){const el=document.getElementById('cd');if(!el)return;let s=Math.max(0,Math.floor((go-Date.now())/1000));
+el.innerHTML=[[s/86400,'天'],[s%86400/3600,'时'],[s%3600/60,'分'],[s%60,'秒']].map(([v,u])=>`<div><b>${Math.floor(v)}</b>${u}</div>`).join('');
+if(!s)document.getElementById('msg').textContent='出发啦！旅途愉快 🎉'}
+function show(){const k=days[location.hash.slice(1)]?location.hash.slice(1):'home';
+document.getElementById('view').innerHTML=days[k]+'<p class="end">✿ 小林 &amp; 小姚 · Bangkok 2027 ✿</p>';
+document.querySelector('nav').innerHTML=Object.entries(names).map(([i,n])=>`<a href="#${i}" class="${i==k?'on':''}">${n}</a>`).join('');tick();scrollTo(0,0)}
+addEventListener('hashchange',show);show();setInterval(tick,1000);
+</script>
+</body>
+</html>
